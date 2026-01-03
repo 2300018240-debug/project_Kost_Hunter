@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+    <ImageView android:id="@+id/ivPreview" android:layout_width="match_parent" android:layout_height="150dp" android:background="#EEE" />
+    <Button android:id="@+id/btnPilihFoto" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pilih Foto"/>
+    <EditText android:id="@+id/etNama" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nama Kost"/>
+    <EditText android:id="@+id/etAlamat" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Alamat"/>
+    <EditText android:id="@+id/etHarga" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Harga" android:inputType="number"/>
+    <Spinner android:id="@+id/spJenis" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Spinner android:id="@+id/spDurasi" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etNoHp" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="No HP" android:inputType="phone"/>
+</LinearLayout>

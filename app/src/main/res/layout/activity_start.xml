@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F4F6F8">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selamat Datang di\nKost Hunter"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:textColor="#1976D2"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnMasukUser"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Masuk sebagai Pencari Kost"
+        android:backgroundTint="#4CAF50"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnMasukAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Login Pemilik Kost"
+        android:backgroundTint="#1976D2"
+        android:textSize="16sp"/>
+
+</LinearLayout>

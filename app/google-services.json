@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "298188746200",
+    "project_id": "kost-hunter-v3",
+    "storage_bucket": "kost-hunter-v3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298188746200:android:9e46bbae60ccac50e516ad",
+        "android_client_info": {
+          "package_name": "com.Kh.kosthunter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUWOegxl8BJtkTRTOek1sR-erXRFXFg8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
